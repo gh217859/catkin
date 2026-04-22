@@ -1,0 +1,7 @@
+<launch>
+    <node name="serial_comm_node" pkg="serial_comm" type="serial_comm_node" output="screen">
+        <param name="port" value="/tmp/ttyV0"/>
+        <param name="baudrate" value="115200"/>
+        <param name="timeout_ms" value="100.0"/>
+    </node>
+</launch>
